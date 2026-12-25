@@ -549,7 +549,7 @@ render();
 
 /* ============ رابط أداة توزيع الملاحظين ============ */
 // رابط أداة «توزيع الملاحظين» (إذا تُرك فارغاً يظهر للمستخدم: «قريباً»)
-var OBSERVERS_URL='https://mohd333.github.io/observers/';
+var OBSERVERS_URL='https://mohd333.github.io/observers_02/';
 function flushSave(){clearTimeout(saveT);try{localStorage.setItem('examApp2',JSON.stringify(S))}catch(e){}}
 function openObservers(){const u=String(OBSERVERS_URL||'').trim();flushSave();if(!u)return alert('👥 توزيع الملاحظين على اللجان\n\nهذه الخدمة قيد الإعداد، وسيتم تفعيلها قريباً بإذن الله.');window.open(u,'_blank','noopener')}
 
